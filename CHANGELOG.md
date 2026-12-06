@@ -6,40 +6,48 @@ Changes to Silmärin are documented here.
 
 This project adheres to [Semantic Versioning](https://semver.org/) and [Conventional Commits](https://www.conventionalcommits.org/).
 
+## v2.1.1 (2026-12-06)
+
+### Changed
+
+- Updated dependencies
+- Improved changelog entry format
+
 ## v2.1.0 (2026-11-14)
 
-### Features
+### Added
 
-- Add an illustrated Tarralappu v2.1.0 manual covering setup, prompts, models, generation, references, refinements, media, costs, and troubleshooting.
-- Update the project catalogue to link readers to the detailed Tarralappu guide.
-- Enable GLightbox for enlarging documentation images, with separate galleries for light and dark themes.
+- Added the illustrated Tarralappu manual
+- Enabled light and dark image galleries
+
+### Changed
+
+- Linked the Tarralappu manual from the project catalogue
 
 ## v2.0.0 (2026-10-31)
 
-### Features
+### Added
 
-- Refresh the project catalogue to cover all nine public GitHub repositories, adding lumikeiju.dev, Saarelai, Orcaboros, and Tarralappu.
-- Add an illustrated Orcaboros v1.0.0 user manual covering setup, mapping profiles, OSM retrieval, review, JOSM export, sessions, troubleshooting, and profile JSON.
-- Add 14 themed screenshot assets and update the homepage and catalogue to introduce user manuals and reference material.
+- Added the illustrated Orcaboros manual
+- Added 14 themed screenshots
+- Added CI builds for pushes and pull requests
+- Added beta and stable release artifacts
 
-### Fixes
+### Changed
 
-- Correct Orcaboros documentation for skipped-stop identities, automatic-match export, read-only tag comparisons, and profile validation restrictions.
-- Clarify Python 3.11+ setup, virtual-environment recovery, dependency updates, and screenshot capture and processing instructions.
-- Remove the standalone ArkkiSnappi and ImproveNode pages; their project overviews are now included in Saarelai.
+- Expanded the catalogue to all nine public repositories
+- Updated the homepage and catalogue to highlight manuals
+- Moved ArkkiSnappi and ImproveNode overviews into Saarelai
+- Pinned Zensical and Pillow for CI and site builds
+- Switched to manual beta and stable promotion
 
-### Dependencies
+### Fixed
 
-- Pin Zensical to 0.1.1 and Pillow to 13.0.0.
-- Use the shared requirements manifest for CI and site builds.
-
-### Deployment
-
-- Add CI builds for pushes and pull requests, and replace automatic deployment with manual `main` → `beta` → `stable` promotion. Stable publishes the tested beta artifact without rebuilding.
-- Attach site ZIPs, checksums, manifests, and provenance to beta and stable releases.
+- Corrected Orcaboros review, export, and profile guidance
+- Clarified Python setup and screenshot instructions
 
 ## v1.0.0 (2026-04-19)
 
-### Features
+### Changed
 
-- Initial refresh
+- Refreshed the site
