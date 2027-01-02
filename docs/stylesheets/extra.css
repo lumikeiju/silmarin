@@ -3,3 +3,14 @@
  *
  * @format
  */
+
+.md-social {
+  flex-wrap: wrap;
+}
+
+/* Leave room for Zensical's floating table of contents button. */
+@media screen and (width < 60em) {
+  .md-social {
+    margin-inline-end: 3rem;
+  }
+}
