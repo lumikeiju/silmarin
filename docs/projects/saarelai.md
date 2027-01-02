@@ -4,6 +4,7 @@
 
 JOSM plugins, tagging presets, MapCSS paint styles, and validator rules, maintained and versioned independently.
 
+- **Website**: [lumikeiju.dev/projects/saarelai](https://lumikeiju.dev/projects/saarelai/)
 - **Repository**: [github.com/lumikeiju/saarelai](https://github.com/lumikeiju/saarelai)
 
 ## Plugins
@@ -15,3 +16,5 @@ JOSM plugins, tagging presets, MapCSS paint styles, and validator rules, maintai
 ## Organization
 
 Each component owns its source, tests, metadata, and changelog. Shared release automation publishes beta artifacts and promotes tested builds to stable.
+
+See the [component catalogue](https://github.com/lumikeiju/saarelai/blob/main/catalog/README.md) for available tools and their latest stable and beta versions.

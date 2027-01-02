@@ -9,7 +9,7 @@ Semi-official resources for the OpenStreetMap US Pedestrian Working Group, inclu
 
 ## Contents
 
-- Machine-readable PWG schema, generated documentation, and schema query tools
-- Schema-generated JOSM tagging preset and MapCSS paint style
-- JOSM validator rules and Ultra schema-tier and readiness visualizations
+- [PWG Schema 1.1.1 in JSON](https://github.com/lumikeiju/osm-us-pwg/blob/main/schema/1.1.1.json) and schema query tools
+- JOSM tagging presets with built-in icons, a MapCSS tier paint style, and validator rules
+- Ultra visualizations for schema tiers and Silver readiness, with Postpass and Overpass variants
 - Archived PWG guides, schemas, and templates

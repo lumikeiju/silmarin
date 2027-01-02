@@ -2,13 +2,16 @@
 
 # OpenStreetMap
 
-Collection of OpenStreetMap mapping resources: JOSM presets and validators, MapCSS styles, Ultra visualizations, queries, guides, and icons.
+OpenStreetMap mapping guides, Overpass QA queries, Ultra visualizations, browser userscripts, and artwork.
 
 - **Website**: [lumikeiju.dev/openstreetmap](https://lumikeiju.dev/openstreetmap/)
 - **Repository**: [github.com/lumikeiju/openstreetmap](https://github.com/lumikeiju/openstreetmap)
 
 ## Contents
 
-- JOSM tagging presets, MapCSS paint styles, and validator rules
-- Ultra visualizations and Overpass QA queries
-- Mapping guides, icons, and light-source illustrations
+- Mapping guides, including how to prepare King County imagery for JOSM
+- Ultra visualizations and Overpass QA queries for addresses and public transport
+- The [better-newkeys userscript](https://github.com/lumikeiju/openstreetmap/blob/main/userscripts/better-newkeys.user.js) for reviewing new OpenStreetMap keys
+- Icons and light-source illustrations
+
+See [Saarelai](saarelai.md) for maintained JOSM tagging presets, MapCSS paint styles, and validator rules.

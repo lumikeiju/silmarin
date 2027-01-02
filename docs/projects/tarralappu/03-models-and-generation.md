@@ -42,7 +42,7 @@ When custom still-image pixel sizing is available, use `auto` or `WIDTHxHEIGHT`.
 - If an explicit format is selected for a transparent background, use PNG or WebP.
 - GIF and multiple outputs use buffered completion rather than streaming. When a GPT Image 2.6 Sunburst or Flare endpoint offers SVG, that output also cannot stream, is generation-only, and requires one output.
 - For GPT Image 2.6, GIF frame controls and preview counts appear only when confirmed by the endpoint. GIF frame sizing is automatic; the offered frame count is within 2–16, and frame duration is within 20–2000 milliseconds in 10-millisecond increments, subject to narrower endpoint limits. The provider may return fewer previews than requested.
-- Streaming previews are temporary. Only completed output is saved, and an interrupted request can still be charged.
+- Streaming previews are temporary. If the stream ends before the completion signal, the card shows **Error** and Tarralappu discards the preview. Check OpenRouter for possible charges before retrying.
 
 These are application constraints, not a promise that every listed format is available for every model. If an older saved selection is unavailable, choose an offered setting before generating. When switching from a custom still-image pixel size to GIF, reset the advanced options to clear the old size.
 

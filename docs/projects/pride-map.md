@@ -9,6 +9,6 @@ Ultra-powered visualization of LGBTQ+-friendliness data in OpenStreetMap.
 
 ## Contents
 
-- OpenStreetMap data using the `lgbtq` and `lgbtq:signed` tags
+- A daily GeoJSON snapshot of OpenStreetMap features with `lgbtq`, `lgbtq:signed`, and related tags
 - Ultra map styles, icons, and supporting utilities
 - An Every Door tagging plugin (in development)

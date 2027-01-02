@@ -7,7 +7,7 @@ Sticky-note-themed browser interface for AI image generation through OpenRouter.
 - **Website**: [lumikeiju.dev/tarralappu](https://lumikeiju.dev/tarralappu/)
 - **Repository**: [github.com/lumikeiju/tarralappu](https://github.com/lumikeiju/tarralappu)
 
-This manual covers **v2.1.0**: connecting OpenRouter, composing prompts, generating images, developing refinements, and managing the resulting media.
+This manual covers connecting OpenRouter, composing prompts, generating images, developing refinements, and managing media in [Tarralappu v2.2.1](https://github.com/lumikeiju/tarralappu/releases/tag/v2.2.1).
 
 !!! warning "Generation can cost money"
 
@@ -46,4 +46,4 @@ Drafting and organizing content do not themselves generate images. Completed car
 
 ## About this manual
 
-The guide was checked on **2026-11-14** against the v2.1.0 interface and [source revision `15c4e7e`](https://github.com/lumikeiju/tarralappu/tree/15c4e7e9986f5a054782648a1249de628a32b8e4).
+The guidance was reviewed against the [v2.2.1 source](https://github.com/lumikeiju/tarralappu/tree/v2.2.1). The screenshots show the v2.1.0 interface, checked on **2026-11-14** at [source revision `15c4e7e`](https://github.com/lumikeiju/tarralappu/tree/15c4e7e9986f5a054782648a1249de628a32b8e4).
