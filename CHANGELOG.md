@@ -6,6 +6,22 @@ Changes to Silmärin are documented here.
 
 This project adheres to [Semantic Versioning](https://semver.org/) and [Conventional Commits](https://www.conventionalcommits.org/).
 
+## v2.2.0 (2027-01-01)
+
+### Added
+
+- Added a Limakuu guide covering Skip Intro and DPS Meter
+
+### Changed
+
+- Updated the Tarralappu manual for v2.2.1
+- Refreshed project descriptions and links in the catalogue and guides
+- Updated Zensical to 0.1.8
+
+### Fixed
+
+- Fixed footer links overflowing or overlapping the contents button on narrow screens
+
 ## v2.1.1 (2026-12-06)
 
 ### Changed
