@@ -8,13 +8,15 @@ Tarralappu saves its board, prompts, model pins, sketch chains, settings, image 
 
 The API key is separate: by default it is held in memory and session storage; **Remember on this device** opts into local storage. Neither the board database nor a request-source snapshot contains the key.
 
-Browser storage can be cleared, evicted, unavailable, or tied to a different browser profile or origin. There is no account-based board synchronization or full-board backup/export control in v2.1.0. Download important images and keep copies of important prompt text separately. An individual image download does not restore a chain, its settings, or its history.
+Browser storage can be cleared, evicted, or unavailable. Download important images and keep separate copies of important prompts. Each image download contains the image itself.
 
 If the page is closed or reloaded while a sketch is queued or generating, the card is restored as an **Error** and can be retried. A request interrupted after it started may still have been charged. Check OpenRouter before retrying.
 
 ## Privacy and network access
 
 The application has no Tarralappu backend. Model discovery and generation use network requests to OpenRouter; the selected model provider may process the prompt and images included in a request. Hosting the application and any provider service are separate from local board storage.
+
+Authenticated OpenRouter requests reject redirects. Tarralappu displays generated previews and results from image data included in the response.
 
 Only send material you are allowed to share. Be especially careful with private reference images, prompts, raw errors, and copied request source. The Random text requests do not send your existing board text or reference images, but they still use OpenRouter and can cost credits.
 

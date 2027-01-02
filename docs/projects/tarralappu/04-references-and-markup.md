@@ -15,6 +15,8 @@ Expand **Style & References** and use the two slots under **Reference Images**:
 
 Use **Upload style ref** or **Upload layout ref** to choose a PNG, JPEG, or WebP file smaller than 50 MiB. The remove button beside an occupied slot removes that shared reference. To use it in a request, check **Attach Style Reference** or **Attach Layout Reference** on the sketch. The two checkboxes and **Attach Style Description** are independent.
 
+If an upload or removal fails, Tarralappu reports the error in that slot and keeps any reference already there.
+
 New root drafts initially select shared context that is present when the draft is created. Ordinary new refinements start with those three attachments off. Check the flags on each card rather than assuming a reference is always sent. A conversational refinement may still include earlier context in its retained history.
 
 Inputs count against the model's total image limit. The limit includes previous outputs, subject references, and checked global images. Tarralappu shows warnings when a model cannot accept images or the selected inputs do not fit. Upload validation and the upstream encoded-request limit are separate: an image accepted for storage can still be too large to send.

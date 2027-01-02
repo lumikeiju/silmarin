@@ -11,4 +11,5 @@ Library for documentation of my projects, built with Zensical.
 
 - [Project manuals and overviews](index.md)
 - [Illustrated Orcaboros user manual](orcaboros/index.md)
+- [Illustrated Tarralappu user manual](tarralappu.md)
 - [Configuration notes](../config/index.md)

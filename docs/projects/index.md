@@ -30,11 +30,15 @@ Semi-official resources for the OpenStreetMap US Pedestrian Working Group, inclu
 
 ## [OpenStreetMap](openstreetmap.md)
 
-Collection of OpenStreetMap mapping resources: JOSM presets and validators, MapCSS styles, Ultra visualizations, queries, guides, and icons.
+OpenStreetMap mapping guides, Overpass QA queries, Ultra visualizations, browser userscripts, and artwork.
 
 ## [Tarralappu](tarralappu.md)
 
 Sticky-note-themed browser interface for AI image generation through OpenRouter, with a guide to prompts, references, sketches, media, and costs.
+
+## [Limakuu](limakuu.md)
+
+Independent mods and utilities for Goobies 2.
 
 ## [Shoreline Bike Parking](shoreline-bike-parking.md)
 
